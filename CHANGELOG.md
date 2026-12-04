@@ -1,3 +1,14 @@
+###### 2026.12.04 [v32.5.1]
+
+```
+Fix a build issue with filename case
+
+### Updates 
+
+fix(ios): static library filename case issue
+fix(ios): ensure xcode output is set per target
+```
+
 ###### 2026.11.26 [v32.5.0]
 
 ```
